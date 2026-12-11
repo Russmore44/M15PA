@@ -1,0 +1,111 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "mount_file_id": "1TvhGl_Tr2PuffTF8Pa-tSZkl9YS9co_X",
+      "authorship_tag": "ABX9TyONgwH8FhCLDsmryzz72Q+c",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/Russmore44/M15PA/blob/main/M15txt.txt\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "id": "jewlMXOBPOVh"
+      },
+      "outputs": [],
+      "source": [
+        "%%writefile PalmerPenguinsM15.txt\n",
+        "\n",
+        "Act as a Python programming tutor, I am a beginning python programmer working\n",
+        "with penguin species counts. Identify two logic errors is this program. The\n",
+        "total should be 342 and Adelie should be the largest count. Give a brief\n",
+        "explanation of each error and the corrected python statements.\n",
+        "\n",
+        "#Palmer Penguins species data\n",
+        "species = [\"Adelie\", \"Chinstrap\", \"Gentoo\"]\n",
+        "counts = [151, 68, 123]\n",
+        "\n",
+        "print(\"Palmer Penguins Analysis\")\n",
+        "print()\n",
+        "\n",
+        "#Calculate the total number of penguins\n",
+        "total = counts[0] + counts[1]\n",
+        "\n",
+        "#Find the species with the largest count\n",
+        "largest_index = counts.index(min(counts))\n",
+        "largest_species = species[largest_index]\n",
+        "largest_count = counts[largest_index]\n",
+        "\n",
+        "#Calculate the percentage of the largest species\n",
+        "percentage = largest_count / total * 100\n",
+        "\n",
+        "#Display the results\n",
+        "print(\"Total penguins:\", total)\n",
+        "print(\"Largest species:\", largest_species)\n",
+        "print(\"Largest count:\", largest_count)\n",
+        "print(f\"Percentage of total: {percentage:.2f}%\")\n",
+        "\n",
+        "\n",
+        "Logic errors\n",
+        "The total excludes the Gentoo count\n",
+        "\n",
+        "The statement only adds the first two counts:\n",
+        "\n",
+        "python\n",
+        "\n",
+        "\n",
+        "total = counts[0] + counts[1]\n",
+        "Correct it by adding all three species counts:\n",
+        "\n",
+        "python\n",
+        "\n",
+        "\n",
+        "total = counts[0] + counts[1] + counts[2]\n",
+        "This produces a total of 342.\n",
+        "\n",
+        "The program finds the smallest count instead of the largest\n",
+        "\n",
+        "The statement uses min(counts), which identifies Chinstrap rather than Adelie:\n",
+        "\n",
+        "python\n",
+        "\n",
+        "\n",
+        "largest_index = counts.index(min(counts))\n",
+        "Use max(counts) instead:\n",
+        "\n",
+        "python\n",
+        "\n",
+        "\n",
+        "largest_index = counts.index(max(counts))\n",
+        "The corrected code will identify Adelie as the largest species, with a count\n",
+        "of 151.\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n"
+      ]
+    }
+  ]
+}
